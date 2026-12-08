@@ -4,7 +4,7 @@ I'm a BS Information Systems student from the Philippines (GMT+8). I help with *
 
 - Open to part-time and freelance work, 10–15 hours a week
 - I work through chat and email, and I reply quickly in writing
-- Contact: [my OnlineJobs.ph profile](https://www.onlinejobs.ph/jobseekers/info/5574242)
+- Contact: [sonjokukakarot@gmail.com](mailto:sonjokukakarot@gmail.com) or [my OnlineJobs.ph profile](https://www.onlinejobs.ph/jobseekers/info/5574242)
 
 ---
 

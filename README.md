@@ -70,4 +70,4 @@ A small app called Stock Console records sales and deliveries and keeps the dash
 | Apps and web | Flutter, Dart, Firebase, HTML, CSS, JavaScript |
 | Design | Canva, Figma (basic) |
 | Learning now | Python, Java, PHP |
-| Other | Online research, documentation, file organization, AI-assisted development (Claude) |
+| Other | Online research, documentation, file organization, AI-assisted development |
